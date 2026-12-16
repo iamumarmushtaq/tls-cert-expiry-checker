@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tls-cert-expiry-checker"
+version = "0.1.0"
+description = "Show when local TLS certificates expire and whether they cover a hostname, with no third-party packages."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["tls", "ssl-certificates", "x509", "certificate-expiry", "devops"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/tls-cert-expiry-checker"
+
+[project.scripts]
+tls-cert-expiry-checker = "tls_cert_expiry_checker:main"
+
+[tool.setuptools]
+py-modules = ["tls_cert_expiry_checker"]
